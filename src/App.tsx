@@ -1,26 +1,25 @@
-import React from 'react';
-import logo from './logo.svg';
-import './App.css';
+import React from "react";
+import ProductManager from "./containers/ProductManager";
 
-function App() {
+const App: React.FC = () => {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.tsx</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
+    <div
+      style={{
+        padding: 70,
+        fontFamily: "Inter, Arial, sans-serif",
+        background: "#f6f7fb",
+        minHeight: "100vh",
+      }}
+    >
+      <header style={{ marginBottom: 20 }}>
+        <h1 style={{ margin: 0, color: "#1f2937" }}>Product Manager</h1>
       </header>
+
+      <main>
+        <ProductManager />
+      </main>
     </div>
   );
-}
+};
 
 export default App;
