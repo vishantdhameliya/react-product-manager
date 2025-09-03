@@ -1,0 +1,23 @@
+.wrap {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+  margin-top: 8px;
+}
+.wrap button {
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  background: white;
+  cursor: pointer;
+}
+.wrap button[disabled] {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.active {
+  background: #2563eb;
+  color: grey;
+  border-color: #2563eb;
+}
